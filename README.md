@@ -136,3 +136,7 @@ The wire format is shaped like a real binary exchange protocol: fixed 20-byte re
 every field sits at a known offset, big-endian because that is network byte order, and
 prices as scaled integers (`1013764` means `101.3764`) because money should never be a
 float. A `_Static_assert` fails the build if struct padding ever changes the size.
+
+## On AI assistance
+
+I used Claude Code to set up the project skeleton and review my code, but the core logic is my own. What mattered to me was not whether I used the tool, but whether I could use it to actually understand this area — and explain my own code in the end.

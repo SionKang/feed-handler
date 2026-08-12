@@ -1,0 +1,6 @@
+pub
+sub
+*.o
+*.dSYM/
+
+mdx-job-posting.md
